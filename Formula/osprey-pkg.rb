@@ -23,8 +23,8 @@ class OspreyPkg < Formula
   def install
     if OS.linux?
       libexec.install "osprey-pkg"
-      (bin/"osprey-pkg").write_env_script(libexec/"osprey-pkg",
-                                         "LD_LIBRARY_PATH" => "#{Formula["openssl@3"].opt_lib}${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}")
+      libraries = "#{formula_opt_lib("openssl@3")}${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+      (bin/"osprey-pkg").write_env_script(libexec/"osprey-pkg", "LD_LIBRARY_PATH" => libraries)
     else
       bin.install "osprey-pkg"
     end
