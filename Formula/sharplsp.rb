@@ -2,7 +2,7 @@
 class Sharplsp < Formula
   desc "Open-source .NET language server with C# and F# intelligence"
   homepage "https://github.com/Nimblesite/SharpLsp"
-  version "0.38.1"
+  version "0.38.2"
   license "MIT"
 
   on_macos do
@@ -11,18 +11,18 @@ class Sharplsp < Formula
     # Declaring the requirement gives Intel Macs a clear architecture error
     # instead of a 404 mid-download.
     depends_on arch: :arm64
-    url "https://github.com/Nimblesite/SharpLsp/releases/download/v0.38.1/sharplsp-darwin-arm64.tar.gz"
-    sha256 "de9242fad4f898546e2da82545366b5a8ec57164fa7c39d4e7323cba48a36ef3"
+    url "https://github.com/Nimblesite/SharpLsp/releases/download/v0.38.2/sharplsp-darwin-arm64.tar.gz"
+    sha256 "94de607fbfb56f127019c64122620e429efafdc17cb6299598859f7988db17d7"
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Nimblesite/SharpLsp/releases/download/v0.38.1/sharplsp-linux-arm64.tar.gz"
-      sha256 "f1fdc07e6efc7e38fdd0fdd54c6845c3a03009b2fd4c6822aca9b3ef11854ab9"
+      url "https://github.com/Nimblesite/SharpLsp/releases/download/v0.38.2/sharplsp-linux-arm64.tar.gz"
+      sha256 "98d702e6d894f9b5785379f84cded990c942d1e42acc36a7509bebca65aa4d83"
     end
     on_intel do
-      url "https://github.com/Nimblesite/SharpLsp/releases/download/v0.38.1/sharplsp-linux-x64.tar.gz"
-      sha256 "0f9ec3ad3b82e4459e31f136188b5603925a6626febd161e8dfaed58abf3f28b"
+      url "https://github.com/Nimblesite/SharpLsp/releases/download/v0.38.2/sharplsp-linux-x64.tar.gz"
+      sha256 "b30c245b8384690d1c32f7ff25c5ed7f05a0369f30e64ef65601d68ca56874a9"
     end
   end
 
