@@ -1,28 +1,28 @@
 class Deslop < Formula
   desc "Live duplicate-code analysis server for AI coding agents"
   homepage "https://github.com/Nimblesite/Deslop"
-  version "0.49.0"
+  version "0.50.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Nimblesite/Deslop/releases/download/v0.49.0/deslop-0.49.0-macos-arm64.tar.gz"
-      sha256 "a65b604712e99d94aadc2d503c9df592745559c5485629f6824a8c15efe2407f"
+      url "https://github.com/Nimblesite/Deslop/releases/download/v0.50.0/deslop-0.50.0-macos-arm64.tar.gz"
+      sha256 "1a7ee179d0f9328072227cfa5858f34824405d34d6ee168656c7852feb019418"
     end
     on_intel do
-      url "https://github.com/Nimblesite/Deslop/releases/download/v0.49.0/deslop-0.49.0-macos-x64.tar.gz"
-      sha256 "be6cd4e2996acbf69db78f54c06c96ae9bc3c1ab0ffb4811aa6eff72443ecfdf"
+      url "https://github.com/Nimblesite/Deslop/releases/download/v0.50.0/deslop-0.50.0-macos-x64.tar.gz"
+      sha256 "60790d7673f395481170bdda36f0f6779d7726c04baadeb6e26844bc40452260"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Nimblesite/Deslop/releases/download/v0.49.0/deslop-0.49.0-linux-arm64.tar.gz"
-      sha256 "5c4c30b359d8ec357248a29dce346e9ebb472b8ee3c571a0fd11b3d40ff7fd12"
+      url "https://github.com/Nimblesite/Deslop/releases/download/v0.50.0/deslop-0.50.0-linux-arm64.tar.gz"
+      sha256 "129f10ffdd8fb4733d20cb3218728157da3f61ead8b1f27c0fea2095d090fcba"
     end
     on_intel do
-      url "https://github.com/Nimblesite/Deslop/releases/download/v0.49.0/deslop-0.49.0-linux-x64.tar.gz"
-      sha256 "59e5bb36775f5fd7db845e5a6edc4beb7db9148450bfa7510c4bf5fba9667df3"
+      url "https://github.com/Nimblesite/Deslop/releases/download/v0.50.0/deslop-0.50.0-linux-x64.tar.gz"
+      sha256 "5dcc4b6a0ec151aec413192398cb4092fcc8339df7aec37ac17c16036595a08b"
     end
   end
 
@@ -40,6 +40,6 @@ class Deslop < Formula
   end
 
   test do
-    assert_match "0.49.0", shell_output("#{bin}/deslop --version")
+    assert_match "0.50.0", shell_output("#{bin}/deslop --version")
   end
 end
