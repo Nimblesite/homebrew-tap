@@ -3,21 +3,21 @@
 class OspreyNative < Formula
   desc "Build native apps for any device: starts an Osprey Native project, fetches its host and runs it"
   homepage "https://nimblesite.github.io/osprey-native/"
-  version "0.7.0"
+  version "0.7.1"
   depends_on "nimblesite/tap/osprey"
   depends_on "nimblesite/tap/osprey-pkg"
 
   on_macos do
     on_arm do
-      url "https://github.com/Nimblesite/osprey-native/releases/download/v0.7.0/osprey-native-0.7.0-darwin-arm64.tar.gz"
-      sha256 "7c270b58e956fbd9be0b102a3e1f61af22061203fed4eabfdd7d120b30378209"
+      url "https://github.com/Nimblesite/osprey-native/releases/download/v0.7.1/osprey-native-0.7.1-darwin-arm64.tar.gz"
+      sha256 "d4c36f9b3bad4591b28bd2239de2fe0691807fef4ed91a9a92cb57b78427a5f3"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/Nimblesite/osprey-native/releases/download/v0.7.0/osprey-native-0.7.0-linux-x64.tar.gz"
-      sha256 "3546accb90f6c51d966d6abb888af58dd48557433f7033228d6f2142cfb44831"
+      url "https://github.com/Nimblesite/osprey-native/releases/download/v0.7.1/osprey-native-0.7.1-linux-x64.tar.gz"
+      sha256 "e73a302d0993e2e506758624fade040ff6124d48e4d598af4b8677599767d53e"
     end
   end
 
@@ -26,6 +26,6 @@ class OspreyNative < Formula
   end
 
   test do
-    assert_match "osprey-native 0.7.0", shell_output("#{bin}/osprey-native --version")
+    assert_match "osprey-native 0.7.1", shell_output("#{bin}/osprey-native --version")
   end
 end
