@@ -1,22 +1,22 @@
 class OspreyPkg < Formula
   desc "Osprey package manager client"
   homepage "https://packages.ospreylang.dev"
-  version "0.12.2"
+  version "0.12.3"
   license "MIT"
 
   depends_on "openssl@3"
 
   on_macos do
     on_arm do
-      url "https://github.com/Nimblesite/osprey-packages/releases/download/v0.12.2/osprey-pkg-v0.12.2-darwin-arm64.tar.gz"
-      sha256 "7750ada20b49e3214fc402fff10d8f0d1071c3d78e19ee0bb4aa1c6c3b2e6999"
+      url "https://github.com/Nimblesite/osprey-packages/releases/download/v0.12.3/osprey-pkg-v0.12.3-darwin-arm64.tar.gz"
+      sha256 "b424c854908e8b4b67ae04dfc2680f0a7a0e820cbf209bc127672531e6120807"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/Nimblesite/osprey-packages/releases/download/v0.12.2/osprey-pkg-v0.12.2-linux-x64.tar.gz"
-      sha256 "4525612bff28a09bf84f4d5d046d5ee3fee288144c5af70f219e3bd7cc40b478"
+      url "https://github.com/Nimblesite/osprey-packages/releases/download/v0.12.3/osprey-pkg-v0.12.3-linux-x64.tar.gz"
+      sha256 "7f6785aa3004a1109f32d7336c44566a4ca85dc358dcbea59accaa6cd475a842"
     end
   end
 
