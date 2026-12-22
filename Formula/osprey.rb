@@ -3,20 +3,20 @@
 class Osprey < Formula
   desc "Osprey — a functional language with algebraic effects, fibers, and compile-time safety"
   homepage "https://ospreylang.dev"
-  version "0.51.1"
+  version "0.51.2"
   depends_on "llvm"
 
   on_macos do
     # Apple Silicon only — no Intel mac build (see release.yml matrix).
     on_arm do
-      url "https://github.com/Nimblesite/osprey/releases/download/v0.51.1/osprey-0.51.1-darwin-arm64.tar.gz"
-      sha256 "4e6aaecdffd0436084b12abb7fac2a69b7ca4eaa95bcb5af15de2ce324e67f45"
+      url "https://github.com/Nimblesite/osprey/releases/download/v0.51.2/osprey-0.51.2-darwin-arm64.tar.gz"
+      sha256 "69e529ab67d9ca5b4fc82b521c6f39a09906194dd7dbb3e654e261a547721907"
     end
   end
 
   on_linux do
-    url "https://github.com/Nimblesite/osprey/releases/download/v0.51.1/osprey-0.51.1-linux-x64.tar.gz"
-    sha256 "193a023f4385771e033e9c25d4d81baf5eae1bd0c6556764913c2f64c5048c32"
+    url "https://github.com/Nimblesite/osprey/releases/download/v0.51.2/osprey-0.51.2-linux-x64.tar.gz"
+    sha256 "f3219d8115cd94eda5b01cd39731a626d0b4f7060ad6ce4d460d9277ae059bc0"
   end
 
   def install
@@ -26,7 +26,7 @@ class Osprey < Formula
   end
 
   test do
-    assert_match "osprey 0.51.1", shell_output("#{bin}/osprey --version")
+    assert_match "osprey 0.51.2", shell_output("#{bin}/osprey --version")
     assert_predicate lib/"libosprey_runtime_klee_gc.bc", :exist?
     assert_predicate lib/"libosprey_runtime_klee_arc.bc", :exist?
     assert_predicate lib/"libosprey_gc_roots.so", :exist?
